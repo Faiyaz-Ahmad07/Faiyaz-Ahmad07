@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Faiyaz Ahmad 👋
 
-<!--
-**Faiyaz-Ahmad07/Faiyaz-Ahmad07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA graduate and Operations Supervisor, building towards a career in data analytics.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages & databases:** Python, SQL (MySQL, SQLite, PostgreSQL)
+- **Data:** Microsoft Excel, data cleaning, data manipulation, data interpretation
+- **Web:** HTML, CSS
+- **Tools:** VS Code, MS Office
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project
+- **Voting System** — a user-friendly voting system built with Python, HTML, CSS and SQL.
+
+## Certifications
+- SKDeft — 40-day Python training programme
+- SKDeft — Django/Flask programme
+- SKDeft — AI & Machine Learning programme
+- Simplilearn SkillUP — PostgreSQL: Become an SQL Developer
+- Simplilearn SkillUP — Introduction to Generative AI Studio
+- Forage — Data Visualization: Empowering Business with Effective Insights
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/faiyaz-ahmad-7247b9322
+- Email: ahmadfaiyaz4900@gmail.com
