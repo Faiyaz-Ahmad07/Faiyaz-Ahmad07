@@ -22,3 +22,4 @@ BCA graduate and Operations Supervisor, building towards a career in data analyt
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/faiyaz-ahmad-7247b9322
 - Email: ahmadfaiyaz4900@gmail.com
+- Portfolio: https://faiyaz-ahmad07.github.io/
